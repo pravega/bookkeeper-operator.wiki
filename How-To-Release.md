@@ -13,6 +13,7 @@ Once the release is created, a new git tag will be automatically created.
 * `git pull origin master`. Make sure that latest commit is in sync with master.
 * Make sure all the docker images are deleted from your system
 * Execute `make build` command
-* Tag the image (e.g. pravega/bookkeeper-operator:0.13) If it is a stable release, tag the same image as latest as well.
+* Tag the image (e.g. pravega/bookkeeper-operator:0.1.3) If it is a stable release, tag the same image as latest as well.
 * Push the image to docker hub and ensure that image is visible in Dockerhub
+
 
