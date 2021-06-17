@@ -15,5 +15,8 @@ Once the release is created, a new git tag will be automatically created.
 * Execute `make build` command
 * Tag the image (e.g. pravega/bookkeeper-operator:0.1.3) If it is a stable release, tag the same image as latest as well.
 * Push the image to docker hub and ensure that image is visible in Dockerhub
+# Publishing Helm charts
+* For releasing helm charts, follow the instructions mentioned in https://github.com/pravega/charts
+* Ensure that charts are updated with correct image tag that is published in docker hub(e.g. pravega/bookkeeper-operator:0.1.3)
 
 
