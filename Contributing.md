@@ -22,6 +22,8 @@ To produce a pull request against bookkeeper operator, follow these steps:
 
 - **Create a pull request:** Github gives you the option of creating a pull request. Give it a title following this format `Issue ###: Description`, e.g., `Issue 1023: Reformat testutils`. Follow the guidelines in the description and try to provide as much information as possible to help the reviewer understand what is being addressed. It is important that you try to do a good job with the description to make the job of the code reviewer easier. A good description not only reduces review time, but also reduces the probability of a misunderstanding with the pull request.
 
+- **Create a pull request on charts:** If the changes made in operator code, requires a change in `helm charts`, need to ensure that Pull Request is raised there and also tested along with chart changes. For raising PR on charts, follow the guidelines mentioned [here](https://github.com/pravega/charts/wiki/Contributing)
+
 - **Merging:** If you are a committer, see this document: [Guidelines for Committers](https://github.com/pravega/bookkeeper-operator/wiki/Guidelines-for-Committers)
 
 Another important point to consider is how to keep up with changes against the base the branch (the one your pull request is comparing against). Let's assume that the base branch is master. To make sure that your changes reflect the recent commits, we recommend that you `rebase` frequently. The command we suggest you use is:
@@ -46,7 +48,7 @@ For the description, there three parts:
 
 - _Problem description:_ Describe what it is that we need to change. If it is a bug, describe the observed symptoms. If it is a new feature, describe it is supposed to be with as much detail as possible.
 
-- _Problem location:_ This part refers to where in the code we are supposed to make changes. For example, if it is bug in the client, then in this part say at least "Client". If you know more about it, then please add it. For example, if you that there is an issue with `SegmentOutputStreamImpl`, say it in this part.
+- _Problem location:_ This part refers to where in the code we are supposed to make changes. For example, if it is bug in the controller, then in this part say at least "controller". If you know more about it, then please add it. For example, if you that there is an issue with reconcile logic of configmap, `reconcileConfigMap`, say it in this part.
 
 - _Suggestion for an improvement:_ This section is designed to let you give a suggestion for how to fix the bug described in the Problem description or how to implement the feature described in that same section. Please make an effort to separate between problem statement (Problem Description section) and solution (Suggestion for an improvement).
 
